@@ -1,1 +1,1 @@
-Welcome to the Marble-Marcher-Community-Edition wiki!
+Welcome to the Marble Marcher Community Edition wiki!
